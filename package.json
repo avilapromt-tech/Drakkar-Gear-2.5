@@ -1,0 +1,16 @@
+{
+  "name": "workspace",
+  "version": "0.0.0",
+  "license": "MIT",
+  "scripts": {
+    "build": "cd artifacts/drakkar-gear && vite build",
+    "dev": "cd artifacts/drakkar-gear && vite",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf node_modules pnpm-lock.yaml artifacts/*/dist lib/*/dist"
+  },
+  "private": true,
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "prettier": "^3.8.1"
+  }
+}
